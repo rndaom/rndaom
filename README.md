@@ -19,4 +19,4 @@
 
 ### Links
 
-[rndaom.com](https://rndaom.com) · [LinkedIn](https://www.linkedin.com/in/anthony-c-06149b395) · [X](https://x.com/aomrnd)
+[rndaom.com](https://rndaom.com) · [X](https://x.com/aomrnd)
